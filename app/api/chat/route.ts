@@ -87,7 +87,7 @@ export async function POST(req: Request) {
   }
 
   const result = streamText({
-    model: openrouter("z-ai/glm-4.7-flash"),
+    model: openrouter("stepfun/step-3.5-flash:free"),
     system,
     messages: await convertToModelMessages(messages),
   });
