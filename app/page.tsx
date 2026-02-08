@@ -94,7 +94,7 @@ function appendStoredChat(chat: CachedChat): void {
   localStorage.setItem(STORAGE_CHATS_KEY, JSON.stringify(chats.slice(0, 50)));
 }
 
-export function getStoredCurrentUser(): { name: string; email: string } | null {
+function getStoredCurrentUser(): { name: string; email: string } | null {
   if (typeof window === "undefined") return null;
   try {
     const raw = localStorage.getItem(STORAGE_CURRENT_USER_KEY);
